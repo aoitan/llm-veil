@@ -242,4 +242,4 @@ database_password=[REDACTED_SECRET]
 
 ## ライセンス
 
-MIT
+[MIT](LICENSE)
